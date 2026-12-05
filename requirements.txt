@@ -1,0 +1,5 @@
+pandas
+matplotlib
+scipy
+statsmodels>=0.14
+notebook
